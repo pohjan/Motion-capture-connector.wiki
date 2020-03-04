@@ -6,7 +6,7 @@ Just download zip packet and install addon from Blender preferences. Activate it
 
 ### Basic usage
 
-Make character with MB-Lab (previously Manuel Bastion Lab). Use normal rig or muscle rig, IK rig not yet supported. Another option is import Makehuman character. Save them with 'cmu db' rig (with default rig cannot imported to Blender with correct bones). Rigify rig is not yet supported.
+Make character with MB-Lab (previously Manuel Bastion Lab). Use normal rig or muscle rig, IK rig not yet supported. Another option is import Makehuman character. Save them with 'cmu db' rig (with default rig cannot imported to Blender with correct bones). Rigify FK has Partial support too.
 
 Next thing is import BVH-file. Correct options are scale 0.01 and scale fps true. So we get bvh in metric scale.
 
@@ -17,3 +17,15 @@ Mocap toolpanel lies in skeleton data panel. There are 'set source armature' but
 Press 'Connect aramatures' and your character should get movements from source rig. Source rig get tweaking proxies. So you can tweak (rotate arrows) if some of the bone does not match original. There are massive amount of different axis variation in BVH:s.
 
 When done just press 'Bake to action button', and you get natural Blender animation keyframes.
+
+### Supported armatures
+
+Source
+* Biped 5 spine bones
+* Biped 3 spine bones
+* Mocaps from dancedb.eu site
+
+Target
+* MB-Lab FK,Muscles
+* Makehuman CMU Rig
+* Rigify (partial)
