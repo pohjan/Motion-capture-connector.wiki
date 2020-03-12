@@ -16,6 +16,8 @@ Mocap toolpanel lies in skeleton data panel. There are 'set source armature' but
 
 Press 'Connect aramatures' and your character should get movements from source rig. Source rig get tweaking proxies. So you can tweak (rotate arrows) if some of the bone does not match original. There are massive amount of different axis variation in BVH:s.
 
+### Bake
+
 When done just press 'Bake to action button', and you get natural Blender animation keyframes.
 
 ### Supported armatures
