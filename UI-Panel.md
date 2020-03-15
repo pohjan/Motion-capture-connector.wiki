@@ -18,11 +18,13 @@ Then one or more bones may get wrong orientation or axis. Now they can correct w
 ### Tweak options
 There are few sliders. Basically they are shortcuts to target armature constraints influence. But these few is very common to tweak.
 
-Pelvis location influence
+Pelvis location influence:
 Some cases you may not use bvh locations, just raw joints movement and you make character movements another way in the scene. That case set influence to zero.
-Shouldes rotation influence
+
+Shoulders rotation influence:
 Some cases shoulders rotated too hard in bvh. They can softening in here.
-Neck rotation influence
+Neck rotation influence:
+
 Some cases neck rotated too hard in bvh.
 
 ### Bake
